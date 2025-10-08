@@ -1,7 +1,8 @@
-package week7.abstract.Latihan;
+
 
 
 abstract class Employ {
+
     String name;
     double salary;
 

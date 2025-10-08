@@ -1,5 +1,3 @@
-package week7.abstract;
-
 public abstract class vehicle{
     String brand;
     String model;
